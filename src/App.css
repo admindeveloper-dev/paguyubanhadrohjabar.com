@@ -1,0 +1,16 @@
+/* Pastikan root aplikasi tidak mengunci warna putih atau membuat pembungkus tengah */
+#root {
+  width: 100% !important;
+  min-height: 100vh !important;
+  background-color: transparent !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+/* Hilangkan paksa segala jenis background bawaan card/box yang tumpang tindih */
+.container-full-page {
+  background: transparent !important;
+  width: 100% !important;
+  box-sizing: border-box;
+}

@@ -1,0 +1,27 @@
+/* RESET SEMUA ATURAN BAWAAN VITE */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color-scheme: dark;
+  background-color: #0f172a !important;
+}
+
+html, body, #root, .main-wrapper-global {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+  background-color: #0f172a !important; /* Paksa warna gelap slate murni ke ujung monitor */
+  color: #f8fafc !important;
+  display: block !important;
+  max-width: none !important;
+}
+
+/* Base class pembungkus konten kita */
+.container-full-page {
+  width: 100% !important;
+  max-width: 1200px !important; /* Supaya konten teks di desktop tidak melar kebesaran, tapi background tetep gelap penuh */
+  margin: 0 auto !important;
+  padding: 40px 24px !important;
+  box-sizing: border-box;
+  background: transparent !important;
+}

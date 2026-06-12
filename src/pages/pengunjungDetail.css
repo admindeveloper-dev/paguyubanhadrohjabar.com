@@ -1,0 +1,22 @@
+.detail-grup-container {
+  padding: 30px;
+  color: #ffffff;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: sans-serif;
+}
+
+.detail-grup-container h1, 
+.detail-grup-container h3 {
+  color: #ffffff;
+}
+
+/* Animasi biar transisinya mulus pas dibuka */
+.animasi-masuk {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
