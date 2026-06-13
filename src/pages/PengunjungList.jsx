@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../supabaseClient'
-import "./pengunjunglist.css";
+import "./pengunjung-list.css";
 
 function PengunjungList() {
   const navigate = useNavigate()
